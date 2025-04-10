@@ -1,0 +1,2 @@
+[25-04-10] Enforce [structured JSON](https://docs.vllm.ai/en/latest/features/structured_outputs.html) response for fields.
+[25-04-09] Add support for [ollama](https://ollama.com/). You can now run `docext` in mac, windows, and linux 🚀.  
